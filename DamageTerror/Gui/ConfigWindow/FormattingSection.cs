@@ -69,7 +69,7 @@ internal static class FormattingSection
         ImGui.Spacing();
         ImGui.TextDisabled("Preview");
 
-        if (ImGui.BeginTable("##fmtPreview", 2, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp))
+        if (ImGui.BeginTable("##fmtPreview", 2, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp | ImGuiTableFlags.Resizable))
         {
             ImGui.TableSetupColumn("Value", ImGuiTableColumnFlags.WidthFixed, 100);
             ImGui.TableSetupColumn("Formatted", ImGuiTableColumnFlags.WidthStretch);
@@ -90,7 +90,7 @@ internal static class FormattingSection
         ImGui.Spacing();
         ImGui.TextDisabled("Percent Preview");
 
-        if (ImGui.BeginTable("##pctPreview", 2, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp))
+        if (ImGui.BeginTable("##pctPreview", 2, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp | ImGuiTableFlags.Resizable))
         {
             ImGui.TableSetupColumn("Value", ImGuiTableColumnFlags.WidthFixed, 100);
             ImGui.TableSetupColumn("Formatted", ImGuiTableColumnFlags.WidthStretch);

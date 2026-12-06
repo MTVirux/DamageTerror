@@ -16,7 +16,6 @@ internal sealed class ItemsTabRenderer : IDetailTabRenderer
     public void Render(in DetailRenderContext ctx)
     {
         var combatant = ctx.Combatant;
-        var index = ctx.Index;
         var isLive = ctx.IsLive;
         var currentSnapshot = ctx.Snapshot;
 
@@ -33,8 +32,8 @@ internal sealed class ItemsTabRenderer : IDetailTabRenderer
 
         var sorted = items.OrderBy(e => e.TimeSec).ToList();
 
-        if (ImGui.BeginTable($"##itemTable_{index}", 2,
-                ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp))
+        if (ImGui.BeginTable("##itemTable", 2,
+                ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp | ImGuiTableFlags.Resizable))
         {
             ImGui.TableSetupColumn("Item", ImGuiTableColumnFlags.None, 0.65f);
             ImGui.TableSetupColumn("Timestamp", ImGuiTableColumnFlags.None, 0.35f);

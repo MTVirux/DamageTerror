@@ -79,7 +79,7 @@ public sealed class ConfigManagementPage
         }
 
         if (ImGui.BeginTable("dt_recovery_table", 4,
-            ImGuiTableFlags.BordersInnerH | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp))
+            ImGuiTableFlags.BordersInner | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingStretchProp | ImGuiTableFlags.Resizable))
         {
             ImGui.TableSetupColumn("Type", ImGuiTableColumnFlags.WidthFixed, 90f);
             ImGui.TableSetupColumn("When", ImGuiTableColumnFlags.WidthFixed, 220f);
